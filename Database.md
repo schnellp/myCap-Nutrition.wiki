@@ -27,6 +27,7 @@
 | package               | Integer ref Package.id  | The package to which the food belongs.
 | type                  | Integer default 0       | Food = 0, Recipe = 1.
 | name                  | Text default 'Unnamed'  | Food name. Should be short (e.g. <30 chars). Length not enforced.
+| notes                 | Text                    | Not used.
 | recipe_servings       | Integer default 1       | Number of servings made by sum of all ingredients.
 | reference_serving_mg  | Integer                 | Serving, in mg, for which nutritional information is specified.
 | kcal                  | Integer                 | Kilocalories (Calories) per serving.
